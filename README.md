@@ -1,4 +1,5 @@
-# EA Node.js + TypeScript + Mongoose
+# EA Node.js + TypeScript + Mongoose  Ejercicio Jan Nogueira
+ IA solo para hacer funcionar la console.table
 
 ## Requisitos Previos
 
