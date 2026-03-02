@@ -49,7 +49,11 @@ async function runDemo() {
         const updatedSupplier = await SupplierService.updateSupplier(supplier1._id, supplierCorrecto);
         console.log("Proveedor actualizado:\n", updatedSupplier);
 
-        const deletedSupplier = await SupplierService.deleteSupplier(supplier1._id);
+        const finalsSuppliers = await SupplierService.getAllSuppliers();
+        console.log("Lista de proveedores:");
+        console.table(finalsSuppliers.map(supplier => ({ id: supplier._id, name: supplier.name, cif: supplier.cif })));
+
+        const deletedSupplier = await SupplierService.deleteSupplier(supplier2._id);
         console.log("Proveedor borrado:\n", deletedSupplier);
 
         const finalSuppliers = await SupplierService.getAllSuppliers();
